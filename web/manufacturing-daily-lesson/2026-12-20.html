@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>周日复盘｜从客户要货到供应商结算</title></head><body style="margin:0;font-family:system-ui,sans-serif;background:#fff"><main><nav style="max-width:52rem;margin:1rem auto;padding:0 1rem"><a href="./">返回课程目录</a></nav><section id="weekly-review-2026-12-20" class="sun-review" aria-labelledby="sun-title">
+<style>
+.sun-review{max-width:52rem;margin:1.5rem auto;padding:1.2rem;color:#152744;background:#f1f6ff;border-radius:18px;text-align:left;line-height:1.63}.sun-review h1,.sun-review h2{line-height:1.26;color:#153466}.sun-review h1{font-size:clamp(1.65rem,4vw,2.55rem)}.sun-review .sun-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.65rem;padding:0;list-style:none}.sun-review .sun-flow li,.sun-review details,.sun-review .sun-question{padding:.8rem 1rem;background:white;border-radius:12px;border:1px solid #cadaf4;margin:.65rem 0}.sun-review summary{cursor:pointer;font-weight:700;color:#163d7e;padding:.2rem}.sun-review .sun-question{border-left:5px solid #a74e09}.sun-review .sun-tag{color:#23539a;font-weight:700}.sun-review details[open] p{animation:sun-note-appear .28s ease-out}@keyframes sun-note-appear{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.sun-review details[open] p{animation:none}}
+</style>
+<p class="sun-tag">制造业业务每日一课 · 周日串联复盘 · 约 15 分钟</p>
+<h1 id="sun-title">从客户要货到供应商结算，哪一环掉链子？</h1>
+<p><strong>计划单排出来，只证明算过；料按时能到、计价有依据，才能确认交付。</strong> 本页所有业务和数字均为通用模拟。</p>
+<ol class="sun-flow"><li>① 销售给交期</li><li>② 生管拆整机计划</li><li>③ 物控核子件缺口</li><li>④ 采购补料和核价</li><li>⑤ 仓库收货、财务对账</li></ol>
+<h2>一笔订单走到底</h2>
+<details open><summary>① 排产：每天能做 50 台，不等于明天能做 50 台</summary><p>客户周五要 100 台。生管（PC）初排周四和周五各 50 台，但还得核产线工时、到料和出货截单时间。这里为便于算例，假定周五完工仍赶得上交付。</p></details>
+<details><summary>② 缺料：每台 2 块板，先算到哪天缺</summary><p>共需 200 块，这是毛需求。周四需 100 块，届时只有 80 块可用，缺 20；周五另有 60 块在途能到，若周四缺口已补齐且库存用完，周五还缺 40。物控（MC）必须分别确认两天的补货，不是只报“总共差 60 块”。</p></details>
+<details><summary>③ 采购：60 块可以换成 3 箱，但不能照抄单价</summary><p>供应商报价 200 元/箱，约定 1 箱＝20 块。补 60 块的货值是 600 元，不是 12,000 元（均不含税和运费）。采购同时确认周四至少到 1 箱，余下 2 箱按周五需求到。仓库验实物数量，财务按合同计价单位对采购订单、收货和发票。</p></details>
+<h2>IT 总监怎么验</h2>
+<p><strong>单据流：</strong>销售需求 → 计划订单 → 采购订单 → 收货 → 应付。<br><strong>实物流：</strong>供应商发料 → 仓库验收 → 车间生产 → 成品出货。<br><strong>资金流：</strong>财务按合同、收货和发票对账，再按条款付款；开出采购单不等于已付款。</p>
+<p>先让销售确认交期，生管确认可排产，物控确认日期和可用量，采购确认到货承诺与换算，财务核计价。这五件事没说清前，不用新增审批来兜底。其他工厂也可以用一张按日期展开的缺料表让五方对同一口径。</p>
+<p>系统先按同一运算号、组织、子件和日期追来源，再核采购单的单位、换算、价格来源和收货。<a href="https://vip.kingdee.com/article/615920803342986240">金蝶云社区：星空旗舰版标准 MRP 指引</a>是标准参考，是否纳入某笔单据及实际可用库存，以对应环境实测为准。</p>
+<p>AI 先做只读预警：发现关键用料晚于开工、箱件换算缺失就发给对应岗位核实，不自动改计划或单价。用预警命中率、提前发现的小时数和人工核对用时衡量效果。实际出货、成本结转和付款并未演练，下周再补。</p>
+<div class="sun-question"><strong>考核｜只答一道</strong><p>周四原承诺补的 1 箱临时改到周五；同时订单显示“60 块 × 200 元”。经理让你今天答复客户“周五能不能按原计划交”。你先拿哪三份证据、找谁确认，最后怎么回复？不要只说“重跑 MRP”。</p></div>
+</section></main></body></html>
